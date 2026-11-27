@@ -1,6 +1,7 @@
 plugins:
   - jekyll-seo-tag
 exclude:
+  - trips/2026-11-puerto-rico.html
   - trips/2016-03-alaska.html
   - trips/2016-12-china.html
   - trips/2019-12-hawaii.html
