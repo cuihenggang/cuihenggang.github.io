@@ -10,7 +10,11 @@ permalink: /trips/2026-11-puerto-rico.html
 
 ## Overview
 
-A Thanksgiving holiday trip to Puerto Rico. One important focus of the trip was to find the 18 Puerto Rican endemic birds, and I got 9 of them. I didn't book any birding tours, because somehow there is only one birding tour company on the island, and it's ridiculously expensive ($475 for a private birding tour).
+A Thanksgiving holiday trip to Puerto Rico.
+
+One important focus of the trip was to find the 18 Puerto Rican endemic birds, and I got 9 of them: Puerto Rican Lizard-Cuckoo, Puerto Rican Tody, Puerto Rican Woodpecker, Puerto Rican Flycatcher, Puerto Rican Vireo, Puerto Rican Tanager, Puerto Rican Oriole, Adelaide’s Warbler, and Puerto Rican Bullfinch.
+
+I didn't book any birding tours, because somehow there is only one birding tour company on the island, and it's ridiculously expensive ($475 for a private birding tour).
 
 Some key birding spots I visited were Bosque Estatal de Maricao, Bosque Estatal de Cambalache, Bosque Nacional El Yunque, and Jardín Botánico de la UPR.
 
@@ -40,11 +44,14 @@ Stay: Rincon of the Seas - Grand Caribbean Hotel
 
 - Early morning birding at Bosque Estatal de Maricao
     - The best birding spot on this island. Many high-elevation endemic birds can only be found here.
-    - I saw the endemic Puerto Rican Tanager, which is also a new bird family for me.
+    - I saw the endemic Puerto Rican Tanager, which was also a new bird family for me.
     - Unfortunately, I missed my other key targets Elfin-woods Warbler and Puerto Rican Euphonia.
     - The best trail for birding is at the 16.8 km marker. The main park facilities are a bit further ahead at around the 16 km marker.
 - Cascada Gozalandia
     - This waterfall is, in my opinion, even better than the one at El Yunque, and it's free (except for a small $3 parking fee).
+
+- Notes
+    - Unfortunately, I didn't have time to spend a night at La Parguera to find Puerto Rican Nightjar and Yellow-shouldered Blackbird.
 
 Stay: Wyndham Grand Rio Mar Rainforest Beach and Golf Resort
 

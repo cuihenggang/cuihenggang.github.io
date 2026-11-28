@@ -12,6 +12,8 @@ permalink: /trips/2022-11-dominican-republic.html
 
 A Thanksgiving holiday trip to the Dominican Republic. The stops includes Santo Domingo, Santiago, Puerto Plata and Punta Cana.
 
+Out of the 35 Hispaniolan endemic birds, I found 6 of them: Hispaniolan Lizard-Cuckoo, Hispaniolan Mango, Broad-billed Tody, Hispaniolan Woodpecker, White-necked Crow, and Palmchat.
+
 [eBird trip report](https://ebird.org/tripreport/155002).
 
 ## Daily Itinerary
@@ -32,6 +34,7 @@ Stay: Alkquimia Hotel Lounge and Bar
 ### Mon, November 21 — Birding Tour
 
 - 7:30am–11:00am: [National Park of the East Birding Tour](https://exploraecotour.com/ecotourism/birding-tours-dominican-republic/birding-tours-bayahibe-la-romana/national-park-of-the-east/)
+    - This was where I did most of birdwatching during this trip.
 - Three Eyes National Park
 
 Stay: Billini Hotel, Historic Luxury

@@ -52,7 +52,8 @@ A West Caribbean cruise trip on Star Princess. The cruise visited Honduras (Roat
 
 - **Laogong & Luca:**: Birding at Planetario Cha'an Ka'an de Cozumel
     - The parking lot is an excellent place for the Cozumel endemics.
-    - Found Black Catbird and Cozumel Emerald there
+    - Out of the four Cozumel endemic birds, I was only able to find Cozumel Emerald (and no photos).
+    - I also found Black Catbird there, which is near-endemic.
 - **Tutu & Logan:** 9:15am, Stingray tour
 - Punta Sur Eco Beach Park
     - For the endemic Pygmy Raccoon
